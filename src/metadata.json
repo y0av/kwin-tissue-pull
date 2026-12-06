@@ -1,0 +1,19 @@
+{
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "Yoz"
+            }
+        ],
+        "Category": "Appearance",
+        "Description": "Minimized windows are pinched like a tissue and pulled through a hole at their taskbar icon",
+        "EnabledByDefault": false,
+        "License": "GPL",
+        "Name": "Tissue Pull",
+        "Version": "1.0.0"
+    },
+    "X-KDE-ConfigModule": "kwin_tissuepull_config",
+    "org.kde.kwin.effect": {
+        "exclusiveGroup": "minimize"
+    }
+}
