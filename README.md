@@ -6,6 +6,8 @@ A minimize effect for KDE Plasma 6. Minimized windows get pinched like a tissue 
 
 Settings: System Settings > Window Management > Desktop Effects > Tissue Pull.
 
+Also on the KDE Store: https://store.kde.org/p/2383720
+
 ## Install
 
 Install the build dependencies. On Fedora:
